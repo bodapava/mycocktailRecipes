@@ -1,0 +1,37 @@
+<%- include("header.ejs") %>
+
+<div class="bodyPart">
+  <% if(locals.drinksList){ %>
+  <div class="row">
+    <% drinksList.forEach((drink) =>{ %>
+
+    <div class="col-md-4 mb-4">
+      <div
+        class="card"
+        style="width: 18rem"
+        id="<%= drink.idDrink  %>">
+        <img
+          src="<%= drink.strDrinkThumb
+            %>"
+          class="card-img-top"
+          alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">
+            <%= drink.strDrink %>
+          </h5>
+          <button
+            class="btn mb-2"
+            type="button"
+            id="<%= drink.idDrink  %>">
+            Recipe & Ingredients
+          </button>
+        </div>
+      </div>
+    </div>
+    <% }) %>
+  </div>
+  <% } else { %> <%- include("error.ejs") %> <% }
+  %>
+</div>
+
+<%- include("footer.ejs") %>

@@ -1,0 +1,39 @@
+.navbar {
+  background-color: #fffd8f;
+  justify-content: center !important;
+}
+
+.footer {
+  background-color: #043915;
+  justify-content: start;
+  color: white;
+}
+
+.bodyPart {
+  background-color: #4c763b;
+  padding: 20px;
+}
+
+.card {
+  background-color: #b0ce88 !important ;
+}
+
+.btn {
+  background-color: #fffd8f !important;
+}
+
+.beverages {
+  color: black;
+  margin: 10px;
+}
+
+.errorbg {
+  background-color: #b0ce88;
+  height: 60rem;
+}
+
+.active {
+  font-weight: bold;
+  color: #4c763b;
+}
+
